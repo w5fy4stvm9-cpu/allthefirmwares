@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [cj123](https://github.com/cj123) project's [allthefirmwares](https://github.com/cj123/allthefirmwares). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 Download All Firmwares
 ======================
 A utility to download all (or specific sets of) Apple's iOS firmware using the [IPSW Downloads API](https://api.ipsw.me/)
